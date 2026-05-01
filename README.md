@@ -66,5 +66,3 @@ pip install -r requirements.txt
 
 
 
-
-amin
