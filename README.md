@@ -62,3 +62,9 @@ pip install -r requirements.txt
 - `src/image_crawler/`：核心逻辑
 - `downloads/`：默认下载目录
 - `data/`：可选数据目录
+
+
+
+
+
+amin
